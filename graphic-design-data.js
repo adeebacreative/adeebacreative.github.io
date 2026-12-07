@@ -6,10 +6,20 @@
 const graphicProjects = [
   {
     tag: "Experiments",
+    title: "Capable",
+    date: "December 2026",
+    context:
+      "A poster inspired by PinkPantheress's album, Heaven Knows (2023). Contrasts pastel pink textures, sheet music, and gold stars alongside dark swirls and gothic typography. It uses layered collage elements and opposing wings to capture the tension between nostalgia and heartbreak.",
+    accent: "#8d6fd6",
+    frames: [{ type: "image", src: "assets/graphic-design/capable.png" }]
+  },
+
+  {
+    tag: "Experiments",
     title: "Hero",
     date: "November 2026",
     context:
-      "An design inspired by Alice in Tim Burton's 'Alice in Wonderland' (2010). Contrasts dark spirals and chains alongside swords and light. It uses monochromatic textures and distorted imagery to capture the exact shift from Alice's captivity to finding her inner hero.",
+      "A design inspired by Alice in Tim Burton's 'Alice in Wonderland' (2010). Contrasts dark spirals and chains alongside swords and light. It uses monochromatic textures and distorted imagery to capture the exact shift from Alice's captivity to finding her inner hero.",
     accent: "#8d6fd6",
     frames: [{ type: "image", src: "assets/graphic-design/hero.png" }]
   },
