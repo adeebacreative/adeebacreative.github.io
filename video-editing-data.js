@@ -79,25 +79,27 @@
       sometimes blocks links that get real traffic. wouldn't rely on it.
 ================================================================== */
 const videoProjects = [
-    {
+  {
     type: "video",
     tag: "Video Essay",
     title: "Misogyny in Gaming (Assignment)",
     date: "September 2026",
-    context: "Video essay for a social marketing subject. Research, scriptwriting, motion graphics and voiceover all by me. Tbh I'm really happy with the result, but I might go back and add more sfx.",
+    context:
+      "Video essay for a social marketing subject. Research, scriptwriting, motion graphics and voiceover all by me. Tbh I'm really happy with the result, but I might go back and add more sfx.",
     poster: "https://img.youtube.com/vi/_kEcwvtBwAI/maxresdefault.jpg",
     preview: "",
     full: "",
     embed: "https://youtu.be/_kEcwvtBwAI",
     accent: "#6c7fdb"
   },
-  
+
   {
     type: "video",
     tag: "Recap Reel",
     title: "IRW 2026 (Recap Reel)",
     date: "September 2026",
-    context: "A recap reel created for IRW 2026, wrapping the event through 3d modelling and motion graphics and sound fx.",
+    context:
+      "A recap reel created for IRW 2026, wrapping the event through 3d modelling and motion graphics and sound fx.",
     poster: "https://img.youtube.com/vi/AlNKu7T7SLk/maxresdefault.jpg",
     preview: "",
     full: "",
@@ -132,8 +134,7 @@ const videoProjects = [
     preview: "",
     full: "",
     embed: "https://youtu.be/PZPaOsTE-ek",
-    accent: "#6c9fdb",
-    pinned: true
+    accent: "#6c9fdb"
   },
 
   {
@@ -160,7 +161,8 @@ const videoProjects = [
     preview: "",
     full: "",
     embed: "https://youtu.be/W_wCLyfJ0aI",
-    accent: "#db9f6c"
+    accent: "#db9f6c",
+    pinned: true
   },
 
   {
@@ -244,7 +246,8 @@ const videoProjects = [
     preview: "",
     full: "",
     embed: "https://youtu.be/jumpHwTEQoM",
-    accent: "#7d6cdb"
+    accent: "#7d6cdb",
+    pinned: true
   },
 
   {
@@ -272,7 +275,8 @@ const videoProjects = [
     preview: "",
     full: "",
     embed: "https://youtu.be/Ir73wv4QaMo",
-    accent: "#6c6c7d"
+    accent: "#6c6c7d",
+    pinned: true
   },
 
   {
