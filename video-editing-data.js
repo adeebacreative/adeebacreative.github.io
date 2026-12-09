@@ -103,6 +103,7 @@ const videoProjects = [
     full: "",
     embed: "https://youtu.be/AlNKu7T7SLk",
     accent: "#6c7fdb",
+    pinned: true
   },
 
   {
@@ -132,6 +133,7 @@ const videoProjects = [
     full: "",
     embed: "https://youtu.be/PZPaOsTE-ek",
     accent: "#6c9fdb",
+    pinned: true
   },
 
   {
@@ -159,7 +161,6 @@ const videoProjects = [
     full: "",
     embed: "https://youtu.be/W_wCLyfJ0aI",
     accent: "#db9f6c"
-    pinned: true
   },
 
   {
@@ -244,7 +245,6 @@ const videoProjects = [
     full: "",
     embed: "https://youtu.be/jumpHwTEQoM",
     accent: "#7d6cdb"
-    pinned: true
   },
 
   {
