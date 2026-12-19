@@ -108,7 +108,7 @@ const videoProjects = [
     pinned: true
   },
 
-  {
+ /*  {
     type: "video",
     tag: "Promo Video",
     title: "IRW 2026 (Promo Video)",
@@ -120,8 +120,8 @@ const videoProjects = [
     full: "",
     embed: "https://youtu.be/Mlz-Rxa25fs",
     accent: "#6c7fdb",
-    pinned: true
-  },
+    pinned: true 
+  }, */
 
   {
     type: "video",
