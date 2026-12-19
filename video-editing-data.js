@@ -123,7 +123,7 @@ const videoProjects = [
     pinned: true 
   }, */
 
-  {
+  /*{
     type: "video",
     tag: "Street Interviews",
     title: "Being an Australian Muslim (OnePath Intern Project)",
@@ -135,7 +135,7 @@ const videoProjects = [
     full: "",
     embed: "https://youtu.be/PZPaOsTE-ek",
     accent: "#6c9fdb"
-  },
+  },*/
 
   {
     type: "video",
